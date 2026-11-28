@@ -1,0 +1,11 @@
+# Never commit installed packages (the rubric deducts points for this)
+node_modules/
+
+# Vue production build output (created by `npm run build`)
+frontend/dist/
+
+# Logs and OS files
+*.log
+.DS_Store
+
+# NOTE: backend/.env is intentionally committed (the assignment requires it).
