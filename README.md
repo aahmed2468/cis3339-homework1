@@ -46,6 +46,14 @@ npm run build    # builds the Vue app into frontend/dist
 npm start        # starts Express + MongoDB connection
 ```
 
+`npm install` at the root automatically runs `scripts/install-all.js`, which installs the `backend` and `frontend` packages. It works the same on Windows, macOS, and Linux.
+
+If you ever need to install the two parts by hand, this does the same thing:
+
+```bash
+cd backend && npm install && cd ../frontend && npm install && cd ..
+```
+
 Then open **http://localhost:3000** in your browser.
 
 ## Development Mode (optional)
@@ -64,6 +72,8 @@ The Vite dev server forwards `/api` requests to the backend.
 ```
 cis3339-homework1/
 ├── package.json            # root scripts: install, build, start
+├── scripts/
+│   └── install-all.js      # run by `npm install`: installs backend + frontend
 ├── backend/
 │   ├── .env                # MongoDB connection settings (committed)
 │   ├── server.js           # Express REST API + serves the built Vue app
